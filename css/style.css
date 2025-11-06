@@ -1,0 +1,170 @@
+/* --- Reset Global e Configurações do Body --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1a1a1a; 
+    color: #f0f0f0; 
+    line-height: 1.6;
+}
+
+/* --- Navegação (Header) --- */
+header {
+    background-color: #0a0a0a;
+    padding: 1.2rem 0;
+    border-bottom: 3px solid #e50000; 
+    position: sticky; 
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex; 
+    justify-content: center; 
+    gap: 2.5rem; }
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0.5rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #e50000; 
+    transform: scale(1.1); 
+}
+button:hover {background-color: blueviolet;}
+.imagem img{
+    width: 200px;
+    height: 200px;
+    margin-top: 30px;
+    border-radius: 50%;
+    border: 3px solid blue;
+}
+
+/* --- Conteúdo Principal (Main) --- */
+main {
+    max-width: 1000px; 
+    margin: 2rem auto; 
+    padding: 2rem;
+    background-color: #2b2b2b; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* --- Títulos --- */
+h1, h2, h3, h4, h5 {
+    color: #e50000; 
+    margin-bottom: 1rem;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.7rem; }
+
+/* --- Parágrafos e Listas --- */
+p {
+    margin-bottom: 1.5rem;
+}
+
+ul, ol {
+    padding-left: 2rem; 
+    margin-bottom: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.75rem; 
+}
+
+/* --- Imagens --- */
+img {
+    max-width: 100%; 
+    height: auto;
+    margin-top: 0.5rem;
+    display: block; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- Links Específicos (Página Inicial) --- */
+
+main a[href="Koenigsegg.html"],
+main a[href="pagani.html"],
+main a[href="porsche.html"] {
+    display: block;
+    border-radius: 8px;
+    overflow: hidden; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+main a[href="Koenigsegg.html"]:hover,
+main a[href="pagani.html"]:hover,
+main a[href="porsche.html"]:hover {
+    transform: scale(1.02); 
+    box-shadow: 0 5px 15px rgba(229, 0, 0, 0.4);
+}
+
+/* --- Formulário (Página de Contato) --- */
+form {
+    display: flex;
+    flex-direction: column; 
+}
+
+form label {
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #f0f0f0;
+}
+
+form input,
+form textarea {
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #555;
+    border-radius: 4px;
+    background-color: #333;
+    color: #f0f0f0;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #e50000;
+    box-shadow: 0 0 5px rgba(229, 0, 0, 0.5);
+}
+
+form button {
+    padding: 0.75rem 1.5rem;
+    background-color: #e50000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    align-self: flex-start; }
+
+form button:hover {
+    background-color: #b00000; }
+
+/* --- Rodapé --- */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #888;
+    background-color: #0a0a0a;
+    border-top: 1px solid #333;
+}
